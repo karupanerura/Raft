@@ -1,2 +1,2 @@
 name = "Raft"
-# badges = ["travis"]
+badges = ["github-actions/test.yml"]

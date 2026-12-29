@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/Raft/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Raft/actions)
 # NAME
 
 Raft - yet another web application framework
